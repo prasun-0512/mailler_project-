@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mailleer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#">Mailleer</a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#campaign">Launch</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <section class="hero-copy">
+          <span class="eyebrow">AI-ready email growth platform</span>
+          <h1>Launch beautiful campaigns that feel personal at scale.</h1>
+          <p>Mailleer unifies segmentation, personalization, automation, and campaign analytics in one polished workspace built for modern teams.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#campaign">Start free</a>
+            <a class="btn btn-secondary" href="#pricing">View plans</a>
+          </div>
+          <div class="stats-row">
+            <div class="stat-pill"><strong>250M+</strong><span>emails sent</span></div>
+            <div class="stat-pill"><strong>98.2%</strong><span>delivery rate</span></div>
+            <div class="stat-pill"><strong>24/7</strong><span>smart automation</span></div>
+          </div>
+        </section>
+
+        <section class="card launch-card" id="campaign">
+          <div class="card-head">
+            <div>
+              <h3>Create campaign</h3>
+              <p>Import contacts, personalize content, and launch instantly.</p>
+            </div>
+            <span class="chip">Fast launch</span>
+          </div>
+          <form id="campaignForm">
+            <label for="subject">Email subject</label>
+            <input id="subject" placeholder="Welcome to your new journey" required />
+            <label for="message">Email body</label>
+            <textarea id="message" rows="5" placeholder="Hi {firstName}, we have a special offer for you today." required></textarea>
+            <label for="template">Campaign template</label>
+            <select id="template">
+              <option value="welcome">Welcome series</option>
+              <option value="promo">Product launch</option>
+              <option value="reengage">Re-engagement</option>
+            </select>
+            <label for="fromName">Sender name</label>
+            <input id="fromName" placeholder="Mailleer" value="Mailleer" />
+            <label for="file">Upload CSV contacts</label>
+            <input id="file" type="file" accept=".csv" required />
+            <button type="submit">Preview campaign</button>
+          </form>
+          <div id="result" class="result">Upload a CSV with columns like email and name to see a live preview.</div>
+        </section>
+      </main>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <span class="eyebrow">Built for modern growth teams</span>
+          <h2>From list import to conversion tracking, every workflow feels effortless.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Smart segmentation</h3>
+            <p>Organize contacts with dynamic audience rules and launch targeted campaigns without complexity.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Personalized messaging</h3>
+            <p>Use first-name and custom field placeholders to make every message feel relevant and timely.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Automation flows</h3>
+            <p>Create onboarding, nurture, and re-engagement journeys with one simple builder.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Deliverability insights</h3>
+            <p>Track engagement trends, manage sender reputation, and improve results with clear reporting.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Multi-channel reach</h3>
+            <p>Coordinate email campaigns with landing page and follow-up outreach for stronger conversion.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Team collaboration</h3>
+            <p>Assign campaigns, share drafts, and keep every launch aligned across your marketing team.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dashboard-section">
+        <div class="section-heading">
+          <span class="eyebrow">Performance at a glance</span>
+          <h2>See your campaign health in real time.</h2>
+        </div>
+        <div class="dashboard-grid">
+          <article class="card dashboard-card">
+            <h3>Campaign overview</h3>
+            <div class="analytics-grid" id="analyticsSummary">
+              <div class="analytics-box"><strong>42%</strong><span>Open rate</span></div>
+              <div class="analytics-box"><strong>8.3%</strong><span>Click rate</span></div>
+              <div class="analytics-box"><strong>97.2%</strong><span>Delivered</span></div>
+            </div>
+          </article>
+          <article class="card dashboard-card">
+            <h3>Preferred templates</h3>
+            <ul id="templateList" class="template-list"></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="section-heading">
+          <span class="eyebrow">Flexible plans</span>
+          <h2>Choose a plan that grows with your business.</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Starter</h3>
+            <p class="price">$19<span>/mo</span></p>
+            <ul>
+              <li>Up to 1,000 contacts</li>
+              <li>Basic automation</li>
+              <li>CSV import</li>
+            </ul>
+          </article>
+          <article class="pricing-card featured">
+            <h3>Growth</h3>
+            <p class="price">$79<span>/mo</span></p>
+            <ul>
+              <li>Advanced segmentation</li>
+              <li>Personalized flows</li>
+              <li>Priority support</li>
+            </ul>
+          </article>
+          <article class="pricing-card">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>Dedicated onboarding</li>
+              <li>Team workspace</li>
+              <li>Premium deliverability</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading">
+          <span class="eyebrow">Trusted by growth teams</span>
+          <h2>Teams love the speed, flexibility, and polished experience.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“Mailleer helped us reduce launch time from hours to minutes.”</p>
+            <strong>— Maya, Product Marketing</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“The templates and automation tools feel as premium as top-tier platforms.”</p>
+            <strong>— Daniel, Growth Lead</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section cta-card">
+        <h2>Ready to bring your campaigns to the next level?</h2>
+        <p>Build, personalize, and grow with a platform that feels as powerful as the best in the market.</p>
+        <a class="btn btn-primary" href="#campaign">Launch Mailleer</a>
+      </section>
+    </div>
+
+    <script>
+      const form = document.getElementById('campaignForm');
+      const result = document.getElementById('result');
+      const templateList = document.getElementById('templateList');
+
+      async function loadDashboardData() {
+        try {
+          const [templatesResponse, analyticsResponse] = await Promise.all([
+            fetch('/api/templates'),
+            fetch('/api/analytics')
+          ]);
+          const templates = await templatesResponse.json();
+          const analytics = await analyticsResponse.json();
+
+          templateList.innerHTML = templates.map((template) => `<li><strong>${template.name}</strong><span>${template.description}</span></li>`).join('');
+
+          document.getElementById('analyticsSummary').innerHTML = `
+            <div class="analytics-box"><strong>${analytics.openRate}</strong><span>Open rate</span></div>
+            <div class="analytics-box"><strong>${analytics.clickRate}</strong><span>Click rate</span></div>
+            <div class="analytics-box"><strong>${analytics.delivered}</strong><span>Delivered</span></div>
+          `;
+        } catch (error) {
+          templateList.innerHTML = '<li>Templates are unavailable right now.</li>';
+        }
+      }
+
+      loadDashboardData();
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const fileInput = document.getElementById('file');
+        if (!fileInput.files[0]) {
+          result.innerHTML = '<span>Please select a CSV file.</span>';
+          return;
+        }
+
+        const formData = new FormData();
+        formData.append('file', fileInput.files[0]);
+        formData.append('subject', document.getElementById('subject').value);
+        formData.append('message', document.getElementById('message').value);
+        formData.append('template', document.getElementById('template').value);
+        formData.append('fromName', document.getElementById('fromName').value);
+
+        try {
+          const response = await fetch('/api/campaigns', {
+            method: 'POST',
+            body: formData
+          });
+          const data = await response.json();
+          result.innerHTML = `
+            <div class="result-title">Campaign preview ready</div>
+            <div><strong>Subject:</strong> ${data.subject}</div>
+            <div><strong>Recipients:</strong> ${data.recipientCount}</div>
+            <div><strong>Template:</strong> ${data.template}</div>
+            <div><strong>Preview:</strong> ${data.personalizedMessage}</div>
+          `;
+        } catch (error) {
+          result.innerHTML = '<span>Could not reach the backend. Make sure the Java app is running.</span>';
+        }
+      });
+    </script>
+  </body>
+</html>
